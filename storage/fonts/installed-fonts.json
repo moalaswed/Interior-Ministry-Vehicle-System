@@ -1,0 +1,12 @@
+{
+    "dejavu sans": {
+        "bold": "C:\\Users\\moeom\\OneDrive\\Desktop\\filament\\FilamentTest\\vendor\\dompdf\\dompdf\/lib\/fonts\/DejaVuSans-Bold",
+        "bold_italic": "C:\\Users\\moeom\\OneDrive\\Desktop\\filament\\FilamentTest\\vendor\\dompdf\\dompdf\/lib\/fonts\/DejaVuSans-BoldOblique",
+        "italic": "C:\\Users\\moeom\\OneDrive\\Desktop\\filament\\FilamentTest\\vendor\\dompdf\\dompdf\/lib\/fonts\/DejaVuSans-Oblique",
+        "normal": "dejavu_sans_normal_29c27084144a13cf1431019e5fb3a694"
+    },
+    "amiri": {
+        "normal": "C:\\laragon\\www\\final_project\\storage\\fonts\/amiri_normal_f2dfe38be3fb9f4c66b06a2a64bd2c5f",
+        "bold": "amiri_bold_b8ddf1775d1182f22412efbe0d523df2"
+    }
+}
